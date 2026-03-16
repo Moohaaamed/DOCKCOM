@@ -5,10 +5,10 @@ services:
     ports:
       - "5000:5000"
     environment:
-      - DB_HOSTE: db
-      - DB_USER: root
-      - DB_PASSWORD: root
-      - DB_NAME: flaskdb
+      - DB_HOSTE = db
+      - DB_USER = root
+      - DB_PASSWORD = root
+      - DB_NAME = flaskdb
     depends_on:
       - db
 
