@@ -5,10 +5,10 @@ services:
     ports:
       - "5000:5000"
     environment:
-      - DB_HOSTE = db
-      - DB_USER = root
-      - DB_PASSWORD = root
-      - DB_NAME = flaskdb
+      DB_HOST: db
+      DB_USER: root
+      DB_PASSWORD: root
+      DB_NAME: flaskdb
     depends_on:
       - db
 
@@ -23,8 +23,8 @@ services:
   db:
     image: mysql:8
     environment:
-      - MYSQL_ROOT_PASSWORD: root
-      - MYSQL_DATABASE: flaskdb
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: flaskdb
     volumes:
       - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql
     ports:
